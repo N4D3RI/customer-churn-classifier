@@ -4,7 +4,7 @@ Beta Bank is losing customers a few at a time, and the marketing arithmetic is s
 
 The brief asked for an F1 of at least 0.59 on data the model had never seen. The final random forest gets 0.6211, with a ROC AUC of 0.8591.
 
-The interesting part is not that number, it is what stood between the first model and it. About 80% of customers stay, and under that 4:1 imbalance an untouched logistic regression scored F1 0.31 while flagging 138 customers out of 408 who actually churned. The model was not bad at understanding risk. It was refusing to speak.
+About 80% of customers stay, and under that 4:1 imbalance an untouched logistic regression scored F1 0.31 while flagging 138 customers out of 408 who actually churned. The model was not bad at understanding risk. It was refusing to speak.
 
 Completed as the Sprint 9 project in the TripleTen Data Science and ML program, and approved on the first submission with no required revisions.
 
