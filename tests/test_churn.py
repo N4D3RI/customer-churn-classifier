@@ -10,10 +10,8 @@ import numpy as np
 import pandas as pd
 import pytest
 from sklearn.dummy import DummyClassifier
-from sklearn.ensemble import RandomForestClassifier
 
 import churn
-
 
 N_ROWS = 1200
 
@@ -128,7 +126,7 @@ def test_prepare_drops_one_dummy_per_category(prepared):
 
 def test_prepare_leaves_no_object_columns(prepared):
     features, _ = prepared
-    assert not any(features.dtypes == object)
+    assert not any(dtype.kind == "O" for dtype in features.dtypes)
 
 
 # -------------------------------------------------------------------- splits
