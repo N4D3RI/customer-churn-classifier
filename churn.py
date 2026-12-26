@@ -1,6 +1,6 @@
 """Beta Bank churn prediction pipeline.
 
-Every step of the submitted Sprint 9 analysis, written as functions that can be
+Every step of the analysis, written as functions that can be
 imported and tested rather than as notebook cells. run_analysis.py drives these
 to regenerate every table and figure in the README.
 """
