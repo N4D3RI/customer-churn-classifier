@@ -6,8 +6,6 @@ The brief asked for an F1 of at least 0.59 on data the model had never seen. The
 
 About 80% of customers stay, and under that 4:1 imbalance an untouched logistic regression scored F1 0.31 while flagging 138 customers out of 408 who actually churned. The model was not bad at understanding risk. It was refusing to speak.
 
-Completed as the Sprint 9 project in the TripleTen Data Science and ML program, and approved on the first submission with no required revisions.
-
 ## The data
 
 10,000 rows, one per customer, from `Churn.csv`.
@@ -37,7 +35,7 @@ One column has gaps: `Tenure` is missing for 909 rows, or 9.1%. Before filling a
 
 Two tenths of a percentage point apart, and just as flat across the three countries. The gap is noise, so the median fill is safe.
 
-The raw file is TripleTen course material so it is not redistributed here. The scripts read it from `/datasets/Churn.csv` by default.
+The raw file is not redistributed here. It is the public bank churn dataset usually shared as Churn_Modelling.csv. The scripts read it from `data/Churn.csv` by default, or from the path given with `--data`.
 
 Churn rate by category, before any modelling:
 
@@ -236,3 +234,7 @@ Python 3, pandas, NumPy, scikit-learn, Matplotlib. CI runs the suite on Python 3
 ## Reproducibility
 
 Every model uses `random_state=12345`, both splits are stratified, the scaler sees training rows only, and `load_data` raises immediately if the schema or completeness assumptions break rather than letting bad numbers flow downstream unnoticed. The final configuration is pinned in `churn.SUBMITTED_CONFIG` instead of being recomputed from the grid on every run, because the top of that grid is a coin flip and the reported model should not change when the coin lands differently.
+
+---
+
+Originally built during the TripleTen Data Science and ML program.

@@ -1,6 +1,6 @@
 """Regenerate every table and figure the README reports.
 
-    python run_analysis.py --data /datasets/Churn.csv
+    python run_analysis.py --data data/Churn.csv
 
 Writes results/RESULTS.md plus seven figures into figures/. Nothing in that
 report is typed in by hand; if a number in the README disagrees with the one
@@ -52,7 +52,7 @@ def scores_frame(rows):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", default="/datasets/Churn.csv", help="path to Churn.csv")
+    parser.add_argument("--data", default="data/Churn.csv", help="path to Churn.csv")
     parser.add_argument("--figures", default="figures", help="directory for the plots")
     parser.add_argument("--results", default="results", help="directory for RESULTS.md")
     parser.add_argument(

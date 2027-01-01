@@ -38,11 +38,11 @@ cd customer-churn-classifier
 pip install -r requirements.txt
 
 pytest                    # 28 tests, no dataset needed
-python run_analysis.py    # needs Churn.csv
+python run_analysis.py    # needs data/Churn.csv, see Data below
 ```
 
 [Full writeup](docs/WRITEUP.md) covers the search, the threshold test and how stable the score is.
 
 **Stack:** scikit-learn, pandas, pytest, GitHub Actions
 
-**Data:** 10,000 bank customers, not included here. Code is [MIT](LICENSE).
+**Data:** 10,000 bank customers, not included here. It is the public bank churn dataset usually shared as Churn_Modelling.csv ([one copy](https://huggingface.co/datasets/An24/Churn_Modelling)). Save it as data/Churn.csv or pass --data. My copy had Tenure missing for 909 rows, which the pipeline fills, so public copies can score slightly differently. Code is [MIT](LICENSE).
